@@ -1,0 +1,11 @@
+id,title,url,locator
+KR_NIER_2025,환경유해인자 위해성평가를 위한 절차와 방법 등에 관한 지침,https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000259382,국립환경과학원고시 제2025-11호 제5조제5항
+KR_NIER_ANNEX3,종민감도 및 평가계수 이용을 위한 최소자료 요건,https://www.law.go.kr/LSW/flDownload.do?bylClsCd=200201&flSeq=152210077,별표 3 물 및 평가계수
+KR_CHEM,화학물질 위해성평가의 구체적 방법 등에 관한 규정,https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000251406,제6조 및 별표 3. 별개 규정으로 해석 범위 확인에 사용
+US001,US EPA Final PFOS aquatic life criteria,https://www.epa.gov/system/files/documents/2024-09/pfos-report-2024.pdf,2024년 9월. Tables 3-1 and 3-2 and Appendix E
+US002,US EPA Acute freshwater aquatic life benchmarks for eight data-limited PFAS,https://www.epa.gov/system/files/documents/2024-09/pfas-report-2024.pdf,2024년 9월. Table 4-2 and Section 5
+US003,US EPA Final PFOA aquatic life criteria,https://www.epa.gov/system/files/documents/2024-09/pfoa-report-2024.pdf,2024년 9월. Tables 3-1 and 3-2 and Appendix E
+HOKE2012,Hoke et al. Chemosphere 87 725–733,https://doi.org/10.1016/j.chemosphere.2011.12.066,Tables 2 4 5 and Section 3
+LATALA2009,Acute toxicity assessment of perfluorinated carboxylic acids towards the Baltic microalgae,https://pubmed.ncbi.nlm.nih.gov/21783999/,시험환경 확인
+ULHAQ2013,Comparison of developmental toxicity of seven perfluoroalkyl acids to zebrafish embryos,https://doi.org/10.1016/j.etap.2013.05.004,시험 기간 및 독성종말점 검토 후보
+PFHXS_ALGA,Perfluorohexane sulfonate-induced energy metabolism disruption in Chlorella pyrenoidosa,https://www.sciencedirect.com/science/article/abs/pii/S0269749126008894,12일 시험

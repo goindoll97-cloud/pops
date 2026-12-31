@@ -1,0 +1,8 @@
+pfas,cas,acute_species_count,algae,cladoceran,fish,other_invertebrate,amphibian,empirical_us_mdr,combined_us_mdr,top4_predicted,lowest_gmav_genus,lowest_gmav_mg_L,lowest_gmav_source,lowest_epa_mdr,lowest_epa_mdr_empirical,locator
+PFOS,1763-23-1,29,0,1,1,1,,8,8,,,,,,,US001 Tables 3-1 and 3-2
+PFOA,335-67-1,27,0,1,1,1,,8,8,,,,,,,US003 Tables 3-1 and 3-2
+PFDA,335-76-2,5,0,1,1,0,1,3,8,4,Caecidotea,8.17,predicted,E,0,US002 Tables 4-2 5-12 5-13 5-27
+PFNA,375-95-1,3,0,1,0,0,1,2,8,3,Amblema,17.58,predicted,G,0,US002 Tables 4-2 5-9 5-10 5-27
+PFHxS,355-46-4,3,0,0,1,0,1,2,6,3,Oncorhynchus,19.19,predicted,A,0,US002 Tables 4-2 5-18 5-19 5-27
+8:2 FTUCA,70887-84-2,2,0,1,1,0,0,2,8,4,Amblema,0.7894,predicted,G,0,US002 Tables 4-2 5-21 5-22 5-27
+7:3 FTCA,812-70-4,2,0,1,1,0,0,2,8,4,Amblema,0.2519,predicted,G,0,US002 Tables 4-2 5-24 5-25 5-27

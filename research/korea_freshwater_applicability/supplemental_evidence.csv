@@ -1,0 +1,9 @@
+pfas,test_substance,species,group,hours,endpoint,value_mg_L,concentration_basis,decision,source_id,locator,reason
+PFOS,PFOS-K,Raphidocelis subcapitata,algae,96,EC50 cell density,71,measured as reported,counted,US001,Appendix E quantitative freshwater plant table (Drottar and Krueger 2000b),EPA reviewed freshwater plant evidence outside animal criteria input
+PFOA,PFOA acid,Raphidocelis subcapitata,algae,96,EC50 growth,207.46,measured as reported,counted,US003,Appendix E p. E-2 (Xu et al. 2013),EPA reviewed freshwater plant evidence outside animal criteria input
+PFDA,PFDA acid,Pseudokirchneriella subcapitata,algae,72,EbC50,10.6,nominal,counted,HOKE2012,Table 5 and section 3,95% CI 5.8 to 15.5 mg/L
+8:2 FTUCA,8:2 FTUCA acid,Pseudokirchneriella subcapitata,algae,72,EbC50,7.5,nominal,counted,HOKE2012,Table 4 and section 3,95% CI 4.4 to 10.5 mg/L
+7:3 FTCA,7:3 acid,Pseudokirchneriella subcapitata,algae,72,EbC50,2.1,nominal,counted,HOKE2012,Table 4 and section 3,95% CI 0.9 to 5.3 mg/L
+PFNA,PFNA,Baltic microalgae,algae,,,,not extracted,excluded,LATALA2009,Study description,Baltic test context does not establish a comparable freshwater endpoint
+PFNA,PFNA,Danio rerio,fish,144,Embryo toxicity,,not extracted,pending,ULHAQ2013,Study description and EPA benchmark supplemental Appendix A,Needs endpoint and test duration eligibility reconciliation with EPA review
+PFHxS,PFHxS,Chlorella pyrenoidosa,algae,288,Growth inhibition at tested concentration,,measured,pending,PFHXS_ALGA,Abstract and results,12 day growth response at tested dose is not a verified comparable short term EC50
